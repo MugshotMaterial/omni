@@ -1,0 +1,14 @@
+#Commands to use on #your-chan - Make sure you edit the omni.tcl and edit #your-channel with the channel name you want the script to  work on!
+
+.yt <url-or-id> - Fetches the YouTube video title (and channel name via oEmbed, with HTML fallback)
+.weather <location> - Shows current temperature, feels-like, humidity, and wind via wttr.in
+.google <query> (alias: .search) - Returns an instant summary and link via the DuckDuckGo API
+.wiki <topic> - Fetches a short Wikipedia article summary
+.define <word> - Looks up a word's definition
+.calc <expression> - Evaluates a safe math expression
+.shorten <url> - Shortens a URL using TinyURL
+.ip [ip-or-host] - Shows geolocation (city, country, ISP) for an IP or host (or the bot's own IP if blank)
+.hash <md5|sha1|sha256|sha512> <text> - Generates a cryptographic hash using openssl
+.time - Displays the current local server time and UTC time
+.code <coding question> (alias: .ai) - Sends a prompt to the configured AI API (Groq / OpenAI-compatible) for concise coding help
+.help - Lists all available commands in the channel
